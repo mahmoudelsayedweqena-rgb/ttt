@@ -1,0 +1,123 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background-image: url(file_00000000237871f4a6f4eb772d7e5826.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sec0{
+    display: flex;
+    color: white;
+}
+
+.sec0 h1{
+    margin-top: 10px;
+}
+
+.sec0 img{
+    width: 80px;
+}
+
+.sec0:hover img{
+    transform: scale(1.05);
+transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.05);
+transition: transform 0.3s ease;
+}
+
+.sec1{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.sec1 h1{
+     font-size: 48px;
+    font-weight: 700;
+    color: white;
+}
+
+.sec1 p{
+    font-size: 25px;
+    color: white;
+    margin-top: 50px;
+}
+
+
+
+.sec1 span{
+    color: #f7b338;
+}
+
+.card{
+    background-image: url(file_00000000d15471f4b81e19ae5968ce09.png);
+    height: 480px;
+    width: 480px;
+    border-radius: 20px;
+    background-size: cover;
+background-position: center;
+/* margin-top: 50px;
+margin-left: 225px; */
+}
+
+.card-body{
+    margin-top: 320px;
+    color: white;
+    position: absolute;
+}
+
+.card1{
+    background-image: url(file_000000001f2471f4bb7802ed387a809c.png);
+    height: 480px;
+    border-radius: 20px;
+    background-size: cover;
+background-position: center;
+/* margin-top: 50px;
+margin-left: -40px; */
+}
+
+.card-body1{
+    margin-top: 320px;
+    color: white;
+    position: absolute;
+}
+
+
+.card2{
+    background-image: url(file_000000001a5871f48d4e1e7a491755a6.png);
+    height: 480px;
+    border-radius: 20px;
+    background-size: cover;
+background-position: center;
+/* margin-top: 50px;
+margin-left: 225px; */
+}
+
+.card-body2{
+    margin-top: 320px;
+    color: white;
+    position: absolute;
+}
+
+
+.card3{
+    background-image: url(file_00000000358c71f4ab74cc3a63b656aa.png);
+    height: 480px;
+    border-radius: 20px;
+    background-size: cover;
+background-position: center;
+/* margin-top: 50px;
+margin-left: -40px; */
+}
+
+.card-body3{
+    margin-top: 320px;
+    color: white;
+    position: absolute;
+}
